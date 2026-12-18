@@ -34,7 +34,7 @@ Audit done.
 [INFO]  T E S T S
 [INFO] -------------------------------------------------------
 [INFO] Running mn.edu.must.sqat.CalculatorTest
-[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.097 s -- in mn.edu.must.sqat.CalculatorTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.117 s -- in mn.edu.must.sqat.CalculatorTest
 [INFO] 
 [INFO] Results:
 [INFO] 
@@ -55,8 +55,8 @@ Audit done.
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  3.807 s
-[INFO] Finished at: 2026-12-18T16:23:21+08:00
+[INFO] Total time:  3.823 s
+[INFO] Finished at: 2026-12-18T16:27:25+08:00
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.jacoco:jacoco-maven-plugin:0.8.12:check (coverage-check) on project lab15-review-ci: Coverage checks have not been met. See log for details. -> [Help 1]
 [ERROR] 
