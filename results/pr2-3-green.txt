@@ -22,22 +22,22 @@ Audit done.
 [INFO] -------------------------------------------------------------
 [ERROR] COMPILATION ERROR : 
 [INFO] -------------------------------------------------------------
-[ERROR] /home/erkhembayar/Documents/Batalgaa/F.CSA313-LAB15/lab15-review-ci/src/main/java/mn/edu/must/sqat/Calculator.java:[50,10] cannot find symbol
+[ERROR] /home/erkhembayar/Documents/Batalgaa/F.CSA313-LAB15/lab15-review-ci/src/main/java/mn/edu/must/sqat/Calculator.java:[44,10] cannot find symbol
+  symbol:   class Test
+  location: class mn.edu.must.sqat.Calculator
+[ERROR] /home/erkhembayar/Documents/Batalgaa/F.CSA313-LAB15/lab15-review-ci/src/main/java/mn/edu/must/sqat/Calculator.java:[45,6] cannot find symbol
+  symbol:   class DisplayName
+  location: class mn.edu.must.sqat.Calculator
+[ERROR] /home/erkhembayar/Documents/Batalgaa/F.CSA313-LAB15/lab15-review-ci/src/main/java/mn/edu/must/sqat/Calculator.java:[50,6] cannot find symbol
   symbol:   class Test
   location: class mn.edu.must.sqat.Calculator
 [ERROR] /home/erkhembayar/Documents/Batalgaa/F.CSA313-LAB15/lab15-review-ci/src/main/java/mn/edu/must/sqat/Calculator.java:[51,6] cannot find symbol
   symbol:   class DisplayName
   location: class mn.edu.must.sqat.Calculator
-[ERROR] /home/erkhembayar/Documents/Batalgaa/F.CSA313-LAB15/lab15-review-ci/src/main/java/mn/edu/must/sqat/Calculator.java:[56,6] cannot find symbol
-  symbol:   class Test
-  location: class mn.edu.must.sqat.Calculator
-[ERROR] /home/erkhembayar/Documents/Batalgaa/F.CSA313-LAB15/lab15-review-ci/src/main/java/mn/edu/must/sqat/Calculator.java:[57,6] cannot find symbol
-  symbol:   class DisplayName
-  location: class mn.edu.must.sqat.Calculator
-[ERROR] /home/erkhembayar/Documents/Batalgaa/F.CSA313-LAB15/lab15-review-ci/src/main/java/mn/edu/must/sqat/Calculator.java:[53,28] cannot find symbol
+[ERROR] /home/erkhembayar/Documents/Batalgaa/F.CSA313-LAB15/lab15-review-ci/src/main/java/mn/edu/must/sqat/Calculator.java:[47,28] cannot find symbol
   symbol:   variable calc
   location: class mn.edu.must.sqat.Calculator
-[ERROR] /home/erkhembayar/Documents/Batalgaa/F.CSA313-LAB15/lab15-review-ci/src/main/java/mn/edu/must/sqat/Calculator.java:[59,27] cannot find symbol
+[ERROR] /home/erkhembayar/Documents/Batalgaa/F.CSA313-LAB15/lab15-review-ci/src/main/java/mn/edu/must/sqat/Calculator.java:[53,27] cannot find symbol
   symbol:   variable calc
   location: class mn.edu.must.sqat.Calculator
 [INFO] 6 errors 
@@ -45,26 +45,26 @@ Audit done.
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  1.960 s
-[INFO] Finished at: 2026-12-18T16:26:01+08:00
+[INFO] Total time:  2.031 s
+[INFO] Finished at: 2026-12-18T16:26:39+08:00
 [INFO] ------------------------------------------------------------------------
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project lab15-review-ci: Compilation failure: Compilation failure: 
-[ERROR] /home/erkhembayar/Documents/Batalgaa/F.CSA313-LAB15/lab15-review-ci/src/main/java/mn/edu/must/sqat/Calculator.java:[50,10] cannot find symbol
+[ERROR] /home/erkhembayar/Documents/Batalgaa/F.CSA313-LAB15/lab15-review-ci/src/main/java/mn/edu/must/sqat/Calculator.java:[44,10] cannot find symbol
+[ERROR]   symbol:   class Test
+[ERROR]   location: class mn.edu.must.sqat.Calculator
+[ERROR] /home/erkhembayar/Documents/Batalgaa/F.CSA313-LAB15/lab15-review-ci/src/main/java/mn/edu/must/sqat/Calculator.java:[45,6] cannot find symbol
+[ERROR]   symbol:   class DisplayName
+[ERROR]   location: class mn.edu.must.sqat.Calculator
+[ERROR] /home/erkhembayar/Documents/Batalgaa/F.CSA313-LAB15/lab15-review-ci/src/main/java/mn/edu/must/sqat/Calculator.java:[50,6] cannot find symbol
 [ERROR]   symbol:   class Test
 [ERROR]   location: class mn.edu.must.sqat.Calculator
 [ERROR] /home/erkhembayar/Documents/Batalgaa/F.CSA313-LAB15/lab15-review-ci/src/main/java/mn/edu/must/sqat/Calculator.java:[51,6] cannot find symbol
 [ERROR]   symbol:   class DisplayName
 [ERROR]   location: class mn.edu.must.sqat.Calculator
-[ERROR] /home/erkhembayar/Documents/Batalgaa/F.CSA313-LAB15/lab15-review-ci/src/main/java/mn/edu/must/sqat/Calculator.java:[56,6] cannot find symbol
-[ERROR]   symbol:   class Test
-[ERROR]   location: class mn.edu.must.sqat.Calculator
-[ERROR] /home/erkhembayar/Documents/Batalgaa/F.CSA313-LAB15/lab15-review-ci/src/main/java/mn/edu/must/sqat/Calculator.java:[57,6] cannot find symbol
-[ERROR]   symbol:   class DisplayName
-[ERROR]   location: class mn.edu.must.sqat.Calculator
-[ERROR] /home/erkhembayar/Documents/Batalgaa/F.CSA313-LAB15/lab15-review-ci/src/main/java/mn/edu/must/sqat/Calculator.java:[53,28] cannot find symbol
+[ERROR] /home/erkhembayar/Documents/Batalgaa/F.CSA313-LAB15/lab15-review-ci/src/main/java/mn/edu/must/sqat/Calculator.java:[47,28] cannot find symbol
 [ERROR]   symbol:   variable calc
 [ERROR]   location: class mn.edu.must.sqat.Calculator
-[ERROR] /home/erkhembayar/Documents/Batalgaa/F.CSA313-LAB15/lab15-review-ci/src/main/java/mn/edu/must/sqat/Calculator.java:[59,27] cannot find symbol
+[ERROR] /home/erkhembayar/Documents/Batalgaa/F.CSA313-LAB15/lab15-review-ci/src/main/java/mn/edu/must/sqat/Calculator.java:[53,27] cannot find symbol
 [ERROR]   symbol:   variable calc
 [ERROR]   location: class mn.edu.must.sqat.Calculator
 [ERROR] -> [Help 1]
