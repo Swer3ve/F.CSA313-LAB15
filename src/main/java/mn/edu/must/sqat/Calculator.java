@@ -47,4 +47,15 @@ public final class Calculator {
         }
         return a * 100.0 / b;
     }
+        @Test
+    @DisplayName("percentOf: энгийн хувь")
+    void percentOfBasic() {
+        assertEquals(25.0, calc.percentOf(1, 4), 1e-9);
+    }
+
+    @Test
+    @DisplayName("percentOf: b == 0 үед 0 буцаах")
+    void percentOfZeroDivisor() {
+        assertEquals(0.0, calc.percentOf(5, 0), 1e-9);
+    }
 }
